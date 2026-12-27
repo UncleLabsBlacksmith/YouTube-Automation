@@ -152,10 +152,14 @@ YOUR_YOUTUBE_API_KEY
 
 4. กด **Update** แล้วกด **Save**
 
-| Scope | ใช้ทำอะไร |
-| --- | --- |
-| `youtube.upload` | อัปโหลดวิดีโอ |
-| `youtube.readonly` | อ่านข้อมูลช่องและรายการวิดีโอ รวมถึงคลิปส่วนตัว |
+เมื่อบันทึกแล้ว ตาราง **Your sensitive scopes** ควรมีแค่สองรายการนี้
+
+| Scope | ข้อความที่ Google แสดง | โปรแกรมใช้ทำอะไร |
+| --- | --- | --- |
+| `.../auth/youtube.upload` | Manage your YouTube videos | อัปโหลดวิดีโอ |
+| `.../auth/youtube.readonly` | View your YouTube account | อ่านข้อมูลช่องและรายการวิดีโอ รวมถึงคลิปส่วนตัว |
+
+ถ้ามีรายการอื่น เช่น `youtube`, `youtube.force-ssl`, `youtubepartner` หรือ `yt-analytics-monetary.readonly` ให้ลบออกแล้วกด **Save** เพราะโปรแกรมนี้ไม่ได้ใช้ และถ้าส่งแอปให้ Google ยืนยันภายหลัง จะต้องชี้แจงเหตุผลของทุก scope ที่ขอ
 
 ### 5.4 สร้าง Client แบบ Desktop app
 
