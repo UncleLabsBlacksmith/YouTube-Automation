@@ -12,6 +12,49 @@
 - อัปโหลดขึ้น YouTube ทันที หรือตั้งเวลาเผยแพร่
 - ดูสถิติและรายการวิดีโอของช่อง
 
+## 🎓 คอร์สเรียนจากลุงวิศวกร
+
+อยากเข้าใจเบื้องหลังโปรเจกต์นี้ หรือสร้างภาพและวิดีโอ AI บนเครื่องตัวเอง เรียนต่อได้กับ 2 คอร์สนี้
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://uncle-engineer.com/course/youtube-api/"><img src="https://uncle-engineer.com/media/file_00000000075892118733510262eabf71.png" alt="คอร์ส YouTube API 101" width="100%"></a>
+
+**[YouTube API 101: AI Video Generation & YouTube Automation](https://uncle-engineer.com/course/youtube-api/)**
+
+Mini-Workshop 1 วันเต็ม สร้างระบบจัดการช่อง YouTube อัตโนมัติด้วย Python
+
+- สร้างวิดีโอด้วย OpenRouter และตัดต่อด้วย FFmpeg
+- อัปโหลดและตั้งเวลาผ่าน OAuth 2.0
+- ติดตามสถิติด้วย API Key และ Dashboard
+- เรียนออนไลน์ ดูย้อนหลังได้
+
+**[👉 ดูรายละเอียดและสมัครเรียน](https://uncle-engineer.com/course/youtube-api/)**
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://uncle-engineer.com/course/comfyui-image-video-generation/"><img src="https://uncle-engineer.com/media/7b76cf94-90f6-42cc-866c-36f6acf429f5.png" alt="คอร์ส ComfyUI 101" width="100%"></a>
+
+**[ComfyUI 101: Local AI Image & Video Generation](https://uncle-engineer.com/course/comfyui-image-video-generation/)**
+
+10 EP รวม 20 ชั่วโมง สร้างภาพและวิดีโอด้วย AI บนเครื่องตัวเองด้วย GPU NVIDIA
+
+- เริ่มส่วน ComfyUI ได้โดยไม่ต้องเขียนโปรแกรม
+- สร้างตัวละครต่อเนื่อง และเปลี่ยนภาพนิ่งเป็นวิดีโอ
+- ต่อยอดเป็น API และหน้าเว็บด้วย Django
+- เรียนสดออนไลน์ เริ่ม 27 มกราคม 2570 ดูย้อนหลังได้
+
+**[👉 ดูรายละเอียดและสมัครเรียน](https://uncle-engineer.com/course/comfyui-image-video-generation/)**
+
+</td>
+</tr>
+</table>
+
+ราคาและโปรโมชันล่าสุดดูได้ที่หน้าคอร์ส · สอบถามที่ LINE `@uncleengineer` หรือ[เพจลุงวิศวกร สอนคำนวณ](https://www.facebook.com/UncleEngineer/)
+
 ## สารบัญ
 
 1. [สิ่งที่ต้องเตรียม](#1-สิ่งที่ต้องเตรียม)
