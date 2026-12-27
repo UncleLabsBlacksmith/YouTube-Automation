@@ -1,0 +1,9 @@
+__pycache__/
+.ruff_cache/
+node_modules/
+studio_data/
+.env*
+client_secret*.json
+youtube-apikey.txt
+.youtube*
+*.sqlite3*

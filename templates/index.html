@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YouTube Automation Studio</title>
+<link rel="stylesheet" href="/static/studio.css">
+<script defer src="/static/studio.js"></script>
+</head>
+<body>
+<header>
+  <div class="shell top">
+    <a class="brand" href="#studio"><span class="youtube"><i data-lucide="play"></i></span><span>YouTube <b>Automation Studio</b></span></a>
+    <nav id="nav"></nav>
+    <div class="flex items-center gap-3">
+      <button class="icon" aria-label="ตั้งค่า" data-action="settings"><i data-lucide="settings"></i></button>
+      <button class="connect" id="connect" data-action="connect"></button>
+    </div>
+  </div>
+</header>
+<main class="shell" id="main"><div class="empty">กำลังเปิด Studio…</div></main>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" hidden></div>
+</body>
+</html>
